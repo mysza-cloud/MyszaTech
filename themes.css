@@ -37,3 +37,4 @@
 :root[data-theme] #project-dialog{background:var(--bg);border-color:var(--line)}
 :root[data-theme] .gallery-heading p{color:var(--text)}
 :root[data-theme] .gallery-heading button{border-color:var(--line);color:var(--text)}
+:root[data-theme=jarvis]{--bg:#050e1c;--mint:#d4ff00;--accent2:#35e6ef;--pale:#eaffad;--pale2:#d4ff00;--ink:#071321;--icon-bg:#d4ff0018;--icon-border:#d4ff0055;--glow:#d4ff0018;--photo-hue:0deg}.brand{color:#ffffff}.brand b{color:#d4ff00}.brand-symbol img{filter:invert(1) sepia(1) saturate(5) hue-rotate(135deg)}

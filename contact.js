@@ -18,7 +18,7 @@
     event.preventDefault();
     if (state !== 'idle' || !form.reportValidity()) return;
     const payload = Object.fromEntries(new FormData(form));
-    directLink.href = 'mailto:michala85@gmail.com?subject=' + encodeURIComponent('Zapytanie o wycenę — Mysza Tech') + '&body=' + encodeURIComponent('Usługa: ' + payload.usluga + '\n\n' + payload.message + '\n\nAdres do odpowiedzi: ' + payload.email);
+    directLink.href = 'mailto:michala85@gmail.com?subject=' + encodeURIComponent('Zapytanie o wycenę — MTech') + '&body=' + encodeURIComponent('Usługa: ' + payload.usluga + '\n\n' + payload.message + '\n\nAdres do odpowiedzi: ' + payload.email);
     fallback.hidden = true;
     state = 'sending';
     button.disabled = true;
