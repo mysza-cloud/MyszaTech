@@ -10,7 +10,7 @@
   fallback.className = 'form-provider';
   fallback.hidden = true;
   const directLink = document.createElement('a');
-  directLink.textContent = 'Napisz bezpośrednio: michala85@gmail.com';
+  directLink.textContent = 'Napisz bezpośrednio: mtech.kontakt@sksoo.pl';
   fallback.append(directLink);
   status.after(fallback);
   let state = 'idle';
@@ -18,7 +18,7 @@
     event.preventDefault();
     if (state !== 'idle' || !form.reportValidity()) return;
     const payload = Object.fromEntries(new FormData(form));
-    directLink.href = 'mailto:michala85@gmail.com?subject=' + encodeURIComponent('Zapytanie o wycenę — MTech') + '&body=' + encodeURIComponent('Usługa: ' + payload.usluga + '\n\n' + payload.message + '\n\nAdres do odpowiedzi: ' + payload.email);
+    directLink.href = 'mailto:mtech.kontakt@sksoo.pl?subject=' + encodeURIComponent('Zapytanie o wycenę — MTech') + '&body=' + encodeURIComponent('Usługa: ' + payload.usluga + '\n\n' + payload.message + '\n\nAdres do odpowiedzi: ' + payload.email);
     fallback.hidden = true;
     state = 'sending';
     button.disabled = true;
